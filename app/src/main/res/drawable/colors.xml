@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <color name="background">#F6F8FC</color>
+
+    <color name="primary">#6C63FF</color>
+
+    <color name="secondary">#9B8CFF</color>
+
+    <color name="white">#FFFFFF</color>
+
+    <color name="textDark">#232323</color>
+
+    <color name="textLight">#7A7A7A</color>
+
+    <color name="highPriority">#FF5252</color>
+
+    <color name="mediumPriority">#FF9800</color>
+
+    <color name="lowPriority">#00C853</color>
+
+</resources>
